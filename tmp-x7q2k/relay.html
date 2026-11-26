@@ -1,5 +1,0 @@
-<!doctype html><meta name="robots" content="noindex"><body>relay
-<script>
-(async()=>{const names=location.hash.slice(1).split(',');for(const n of names){const b=await fetch(n).then(r=>r.arrayBuffer());(window.opener||parent).postMessage({name:n,buf:b},'*',[b]);}
-(window.opener||parent).postMessage({done:true},'*');})();
-</script>
